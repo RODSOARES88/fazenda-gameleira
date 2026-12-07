@@ -1,12 +1,12 @@
 {
-  "atualizado": "01/12/2026",
-  "fonte": "Curadoria via web (Scot Consultoria — reposição, boi e vaca MG/SP à vista, 30/11; Cepea/Esalq boi, milho e soja Paranaguá e B3 30/11 via Notícias Agrícolas; dólar 30/11 via imprensa e PTAX/BCB; Conseleite-MG 25/11 via MilkPoint; Inmet via Revista Cultivar/MilkPoint; TV Sim Brasil/Abiec/Secex sobre exportação). Queijo e mel: valores anteriores mantidos, sem cotação nova na mesma base (o índice FIPMEL marca R$ 18,99/kg em MG em 01/12, mas é outra base). Valores de referência, datados — não é feed de bolsa em tempo real.",
-  "arroba": { "norteMG": 386.0, "cepea": 398.1, "vacaMG": 361.0, "sp": 391.0 },
+  "atualizado": "07/12/2026",
+  "fonte": "Curadoria via web (Scot Consultoria via Notícias Agrícolas — reposição MG 04/12, boi e vaca MG/SP à vista 03/12; Cepea/Esalq boi, milho e soja Paranaguá e B3 04/12 via Notícias Agrícolas; dólar 04/12 via Brasil61/Times Brasil; Inmet/Agência Minas 03–04/12; Secex/HN Agro e Abiec sobre exportação). Leite (Conseleite-MG 25/11), queijo e mel: valores anteriores mantidos, sem cotação nova na mesma base. Valores de referência, datados — não é feed de bolsa em tempo real.",
+  "arroba": { "norteMG": 386.0, "cepea": 397.5, "vacaMG": 363.0, "sp": 391.0 },
   "cestas": {
     "🐂 Gado": [
-      { "item": "Boi gordo", "val": "R$ 386,00", "un": "/@ MG", "tend": "up" },
-      { "item": "Vaca gorda", "val": "R$ 361,00", "un": "/@ MG", "tend": "up" },
-      { "item": "Bezerro (reposição)", "val": "R$ 4.058", "un": "/cab Nelore", "tend": "down" }
+      { "item": "Boi gordo", "val": "R$ 386,00", "un": "/@ MG", "tend": "flat" },
+      { "item": "Vaca gorda", "val": "R$ 363,00", "un": "/@ MG", "tend": "up" },
+      { "item": "Bezerro (reposição)", "val": "R$ 4.158", "un": "/cab Nelore", "tend": "up" }
     ],
     "🧀 Leite & Queijo": [
       { "item": "Leite ao produtor", "val": "R$ 2,72", "un": "/litro MG", "tend": "down" },
@@ -16,17 +16,17 @@
       { "item": "Mel ao produtor", "val": "R$ 14,50", "un": "/kg", "tend": "flat" }
     ],
     "🌽 Insumos & Câmbio": [
-      { "item": "Milho", "val": "R$ 68", "un": "/saca 60kg", "tend": "flat" },
-      { "item": "Soja", "val": "R$ 165", "un": "/saca 60kg", "tend": "down" },
-      { "item": "Dólar", "val": "R$ 5,57", "un": "/US$", "tend": "down" }
+      { "item": "Milho", "val": "R$ 67", "un": "/saca 60kg", "tend": "flat" },
+      { "item": "Soja", "val": "R$ 165", "un": "/saca 60kg", "tend": "flat" },
+      { "item": "Dólar", "val": "R$ 5,71", "un": "/US$", "tend": "up" }
     ]
   },
   "noticias": [
-    { "tag": "Reposição", "ico": "🐮", "cor": "warn", "t": "Bezerro em MG recua para R$ 4.058/cab (-1,1%)", "d": "Scot Consultoria (<b>30/11</b>): bezerro Nelore de 12 meses (240 kg) em Minas a <b>R$ 4.057,60/cab</b> (R$ 16,91/kg), contra R$ 4.103,02 em 19/11 (<b>-1,1%</b>). Troca em <b>10,38 arrobas</b> (eram 10,61); desmama de 195 kg a <b>R$ 3.660</b>. Pausa após duas altas: segue acima de R$ 4 mil e do início de novembro (R$ 3.972)." },
-    { "tag": "Mercado", "ico": "🐂", "cor": "ok", "t": "Norte de MG: boi a R$ 386 e vaca a R$ 361/@", "d": "Scot (30/11, à vista): no <b>Norte de Minas</b> o boi subiu <b>R$ 5,50</b> desde 22/11, para <b>R$ 386/@</b>, e a vaca <b>R$ 7</b>, para <b>R$ 361/@</b>; BH a R$ 389 e SP a R$ 391. <b>Cepea a R$ 398,10</b> e B3 em <b>R$ 408,70</b> (dez) e <b>R$ 410</b> (jan). A semana abriu estável em São Paulo." },
-    { "tag": "Câmbio", "ico": "💵", "cor": "info", "t": "Dólar devolve a alta e fecha novembro a R$ 5,57", "d": "Depois de encostar em R$ 6, o dólar caiu cerca de <b>4% na semana</b> até 27/11 e fechou 30/11 perto de <b>R$ 5,57</b> (+1% no dia, <b>+2,3% no mês</b>). Alivia a <b>soja, a R$ 165,10</b> (Paranaguá), com <b>milho parado em R$ 67,97</b>; por outro lado, tira parte do apoio à carne exportada." },
-    { "tag": "Geopolítica", "ico": "🇨🇳", "cor": "info", "t": "China volta às compras; cota de 2027 pode acabar cedo", "d": "Exportação de carne bovina somou <b>US$ 1,27 bi</b> em três semanas de novembro (Secex). A cota de 2027 é de <b>1,128 milhão de t</b>; fora dela a tarifa é de <b>67%</b>. A Abiec alertou que, sem escalonar os embarques, ela <b>pode se esgotar já em março</b> — apoio no curto prazo, risco depois." },
-    { "tag": "Clima", "ico": "🌦️", "cor": "warn", "t": "Semana de pouca chuva no norte de Minas", "d": "O Inmet prevê de 30/11 a 7/12 <b>volumes reduzidos no norte e nordeste mineiro</b>; a chuva forte fica no sul do estado. Para dezembro, espera chuva <b>acima da média em grande parte de MG</b>, mas irregular, com calor acima do normal. Vale <b>não apertar a lotação</b> até o pasto firmar." },
-    { "tag": "Leite", "ico": "🥛", "cor": "warn", "t": "Conseleite-MG projeta mais uma queda: R$ 2,72/litro", "d": "Reunião de 25/11: leite entregue em novembro (pago em dezembro) projetado em <b>R$ 2,7157/litro</b>, ou <b>-R$ 0,08 (-2,9%)</b> frente a outubro (R$ 2,7978). É projeção: em setembro o valor era R$ 2,8658. Pressiona a margem e favorece <b>agregar valor no queijo</b>." }
+    { "tag": "Reposição", "ico": "🐮", "cor": "ok", "t": "Bezerro em MG volta a subir: R$ 4.158/cab (+2,5%)", "d": "Scot Consultoria (<b>04/12</b>): bezerro Nelore de 12 meses (240 kg) em Minas a <b>R$ 4.157,83/cab</b> (R$ 17,32/kg), contra R$ 4.057,60 em 30/11 (<b>+2,5%</b>) — novo topo da série recente. Troca em <b>10,56 arrobas</b> (eram 10,38); desmama de 195 kg a <b>R$ 3.643</b>. Reposição cara e firme: bom momento para quem <b>vende bezerro</b>." },
+    { "tag": "Mercado", "ico": "🐂", "cor": "info", "t": "Norte de MG: boi parado em R$ 386; vaca sobe a R$ 363/@", "d": "Scot (03/12, à vista): <b>Norte de Minas</b> com boi a <b>R$ 386/@</b> (R$ 390 a prazo) e vaca a <b>R$ 363/@</b> (+R$ 2); BH a R$ 389 e SP a R$ 391. Na sexta (4) houve altas pontuais no norte de Minas. <b>Cepea a R$ 397,50</b> (-0,1% em dezembro); B3 recuou a <b>R$ 398,85</b> (dez) e <b>R$ 401,50</b> (jan)." },
+    { "tag": "Câmbio", "ico": "💵", "cor": "info", "t": "Dólar volta a R$ 5,71 com tensão fiscal", "d": "O dólar à vista fechou 04/12 perto de <b>R$ 5,71</b> (+0,5% no dia, <b>+3,5% na semana</b>), pressionado pelo quadro fiscal e pelo payroll dos EUA. Ajuda a carne exportada; <b>soja a R$ 165,44</b> (Paranaguá) e <b>milho a R$ 67,23</b> (Cepea) seguem de lado." },
+    { "tag": "Geopolítica", "ico": "🇨🇳", "cor": "warn", "t": "Embarques à China aceleram; cota de 2027 pode durar 3 meses", "d": "Novembro teve média de <b>13,6 mil t/dia útil</b> de carne bovina, a maior do ano, puxada pelos envios para a <b>cota chinesa de 2027</b> (1,128 milhão de t). A Abiec alerta que ela pode <b>acabar em março</b>; depois, tarifa de <b>67%</b>. Apoio ao boi agora, risco no 2º trimestre." },
+    { "tag": "Clima", "ico": "🌦️", "cor": "warn", "t": "Norte de Minas segue com pouca chuva", "d": "Novembro foi chuvoso em todo o estado, mas o Inmet previu para 30/11–07/12 acumulados <b>abaixo de 3 mm no norte e nordeste mineiro</b>; as pancadas de 07/12 ficam no centro-sul e oeste. Dezembro deve ter <b>calor acima da média</b>. Manter lotação moderada até o pasto firmar." },
+    { "tag": "Leite", "ico": "🥛", "cor": "warn", "t": "Leite em MG segue projetado a R$ 2,72/litro", "d": "Última referência do Conseleite-MG (25/11): leite de novembro, pago em dezembro, em <b>R$ 2,7157/litro</b> (<b>-2,9%</b> sobre outubro). Sem nova reunião até agora. Margem apertada reforça <b>agregar valor no queijo</b>." }
   ]
 }
